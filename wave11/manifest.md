@@ -347,7 +347,7 @@ clips: audio/it-19312.mp3 / audio/ar-19312.mp3 (audio_index 1006)
 
 ## 70. id 19313 [V]
 IT: In presenza del segnale raffigurato è vietato sorpassare i veicoli che si sono fermati per lasciare attraversare i bambini
-AR: ممنوع تتخطى عربية واقفة تعدّي أطفال.
+AR: لو فيه عربية واقفة بتستنى أطفال يعدّوا الشارع، ممنوع تتخطاها خالص.
 clips: audio/it-19313.mp3 / audio/ar-19313.mp3 (audio_index 1007)
 
 ## 71. id 19314 [F]
