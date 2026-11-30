@@ -360,7 +360,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata per esigenze del conducente può avere la durata massima di dieci minuti",
-   "ar_explanation": "لا يحدد القانون عشر دقائق كحد أقصى عام لـ fermata؛ الشرط ألا تعرقل المرور.",
+   "ar_explanation": "لا يوجد حد عام مدته عشر دقائق لـ fermata لحاجة السائق؛ المهم ألا تعرقل حركة المرور.",
    "clip_it": "audio/it-23648.mp3",
    "clip_ar": "audio/ar-23648.mp3",
    "audio_index_suggestion": 5268
@@ -492,7 +492,7 @@
    "topic": "sosta",
    "answer": "V",
    "it_read_text": "Fuori dei centri abitati, il conducente, in caso di fermata, deve collocare, se possibile, il veicolo fuori della carreggiata",
-   "ar_explanation": "خارج المناطق السكنية، ضع المركبة خارج الطريق عند fermata إن أمكن.",
+   "ar_explanation": "خارج المناطق السكنية، ضع المركبة خارج مسار المركبات عند fermata إذا أمكن.",
    "clip_it": "audio/it-23660.mp3",
    "clip_ar": "audio/ar-23660.mp3",
    "audio_index_suggestion": 5280
@@ -525,7 +525,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "Fuori dei centri abitati, il conducente, in caso di fermata ha l'obbligo di collocare il veicolo fuori della carreggiata, eventualmente su una pista ciclabile",
-   "ar_explanation": "لا يجوز وضع المركبة على مسار الدراجات عند التوقف خارج المناطق السكنية.",
+   "ar_explanation": "خارج المناطق السكنية، لا تستخدم مسار الدراجات مكاناً للتوقف.",
    "clip_it": "audio/it-23664.mp3",
    "clip_ar": "audio/ar-23664.mp3",
    "audio_index_suggestion": 5283
@@ -591,7 +591,7 @@
    "topic": "sosta",
    "answer": "V",
    "it_read_text": "Fuori dai centri abitati e sulle strade urbane di scorrimento la fermata è vietata in prossimità dei dossi.",
-   "ar_explanation": "خارج المناطق السكنية وعلى الطرق الحضرية الرئيسية، يحظر التوقف قرب قمم المرتفعات.",
+   "ar_explanation": "خارج المناطق السكنية وعلى الطرق الحضرية ذات التدفق المروري السريع، يمنع التوقف قرب قمة المرتفع.",
    "clip_it": "audio/it-23670.mp3",
    "clip_ar": "audio/ar-23670.mp3",
    "audio_index_suggestion": 5289
@@ -602,7 +602,7 @@
    "topic": "sosta",
    "answer": "V",
    "it_read_text": "La fermata è vietata nelle curve e, fuori dei centri abitati e sulle strade urbane di scorrimento, anche in loro prossimità",
-   "ar_explanation": "يحظر التوقف في المنحنيات، وكذلك بالقرب منها خارج المناطق السكنية وعلى الطرق الحضرية الرئيسية.",
+   "ar_explanation": "التوقف ممنوع في المنحنيات، وقربها خارج المناطق السكنية وعلى الطرق الحضرية ذات التدفق السريع.",
    "clip_it": "audio/it-23671.mp3",
    "clip_ar": "audio/ar-23671.mp3",
    "audio_index_suggestion": 5290
@@ -613,7 +613,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata sul margine destro della carreggiata",
-   "ar_explanation": "ليس التوقف عند الحافة اليمنى ممنوعاً بحد ذاته؛ نفّذه بأمان ومن دون إعاقة السير.",
+   "ar_explanation": "يجوز التوقف بمحاذاة الحافة اليمنى إذا كان آمناً ولا يعرقل السير.",
    "clip_it": "audio/it-23672.mp3",
    "clip_ar": "audio/ar-23672.mp3",
    "audio_index_suggestion": 5291
@@ -624,7 +624,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata lungo il margine sinistro di una carreggiata a senso unico di circolazione",
-   "ar_explanation": "في طريق حضري باتجاه واحد، ليس التوقف عند الحافة اليسرى ممنوعاً بحد ذاته.",
+   "ar_explanation": "يجوز التوقف بمحاذاة الحافة اليسرى في طريق باتجاه واحد؛ ليس ممنوعاً دائماً.",
    "clip_it": "audio/it-23673.mp3",
    "clip_ar": "audio/ar-23673.mp3",
    "audio_index_suggestion": 5292
@@ -646,7 +646,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata allo sbocco dei passi carrabili",
-   "ar_explanation": "الوقفة القصيرة عند مدخل السيارات ليست محظورة، لكن الركن هناك ممنوع.",
+   "ar_explanation": "الوقفة عند مخرج مدخل السيارات مسموحة؛ الحظر هناك يخص الركن.",
    "clip_it": "audio/it-23675.mp3",
    "clip_ar": "audio/ar-23675.mp3",
    "audio_index_suggestion": 5294
@@ -723,7 +723,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata limitatamente alle ore di esercizio, in corrispondenza dei distributori di carburante",
-   "ar_explanation": "في ساعات العمل، المنع قرب مضخات الوقود يتعلق بالركن لا بالوقفة القصيرة.",
+   "ar_explanation": "في ساعات تشغيل مضخات الوقود، المنع قربها يخص الركن لا الوقفة المؤقتة.",
    "clip_it": "audio/it-23682.mp3",
    "clip_ar": "audio/ar-23682.mp3",
    "audio_index_suggestion": 5301
@@ -734,7 +734,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata dopo il segnale DIVIETO DI SOSTA",
-   "ar_explanation": "إشارة منع الركن تحظر ترك المركبة، لكنها لا تمنع الوقفة القصيرة وحدها.",
+   "ar_explanation": "علامة DIVIETO DI SOSTA تمنع الركن، لا fermata القصيرة.",
    "clip_it": "audio/it-23683.mp3",
    "clip_ar": "audio/ar-23683.mp3",
    "audio_index_suggestion": 5302
@@ -756,7 +756,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata lungo le autostrade, anche in caso di emergenza",
-   "ar_explanation": "يحظر التوقف على الطرق السريعة، لكن يستثنى التوقف الاضطراري في المكان المخصص.",
+   "ar_explanation": "التوقف على الطريق السريع ليس محظوراً في الطوارئ داخل المكان المخصص.",
    "clip_it": "audio/it-23685.mp3",
    "clip_ar": "audio/ar-23685.mp3",
    "audio_index_suggestion": 5304
@@ -767,7 +767,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "Nei centri abitati la fermata è vietata in prossimità delle aree di intersezione, a più di 5 metri",
-   "ar_explanation": "في المدن، حظر التوقف قرب التقاطع يشمل أقل من خمسة أمتار، لا ما يتجاوزها.",
+   "ar_explanation": "داخل المناطق السكنية، الحظر قرب التقاطع لا يمتد لما بعد خمسة أمتار.",
    "clip_it": "audio/it-23686.mp3",
    "clip_ar": "audio/ar-23686.mp3",
    "audio_index_suggestion": 5305
@@ -778,7 +778,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è consentita sulle corsie di accelerazione, purché brevissima",
-   "ar_explanation": "حارة التسارع مخصصة للاندماج؛ لا يجوز التوقف فيها ولو لبرهة.",
+   "ar_explanation": "حارة التسارع للاندماج في الطريق، فلا تتوقف فيها ولو لبرهة.",
    "clip_it": "audio/it-23687.mp3",
    "clip_ar": "audio/ar-23687.mp3",
    "audio_index_suggestion": 5306
@@ -822,7 +822,7 @@
    "topic": "sosta",
    "answer": "V",
    "it_read_text": "La fermata è consentita allo sbocco dei passi carrabili",
-   "ar_explanation": "الوقفة القصيرة عند مدخل السيارات جائزة، بينما الركن هناك ممنوع.",
+   "ar_explanation": "يجوز التوقف القصير عند مخرج مدخل السيارات؛ لا تترك المركبة مركونة هناك.",
    "clip_it": "audio/it-23691.mp3",
    "clip_ar": "audio/ar-23691.mp3",
    "audio_index_suggestion": 5310
@@ -833,7 +833,7 @@
    "topic": "sosta",
    "answer": "V",
    "it_read_text": "La fermata è consentita davanti ai cassonetti dei rifiuti urbani",
-   "ar_explanation": "يجوز التوقف لفترة قصيرة أمام حاوية النفايات؛ الركن هو الممنوع.",
+   "ar_explanation": "يجوز التوقف أمام حاوية النفايات؛ أما الركن فيمنع تفريغها.",
    "clip_it": "audio/it-23692.mp3",
    "clip_ar": "audio/ar-23692.mp3",
    "audio_index_suggestion": 5311
@@ -855,7 +855,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata per esigenze di brevissima durata è vietata sulle piste ciclabili ma non agli sbocchi di esse",
-   "ar_explanation": "التوقف القصير ممنوع على مسار الدراجات وعند مداخله، وكلا الموضعين محظور.",
+   "ar_explanation": "يحظر التوقف على مسار الدراجات وعند مخارجه حتى لو كانت المدة قصيرة.",
    "clip_it": "audio/it-23694.mp3",
    "clip_ar": "audio/ar-23694.mp3",
    "audio_index_suggestion": 5313
@@ -866,7 +866,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata allo sbocco dei passi carrabili",
-   "ar_explanation": "مدخل السيارات ليس موضعاً يحظر فيه التوقف القصير؛ الحظر يخص الركن.",
+   "ar_explanation": "يجوز التوقف لحظياً عند مخرج مدخل السيارات؛ الممنوع هو الركن.",
    "clip_it": "audio/it-23695.mp3",
    "clip_ar": "audio/ar-23695.mp3",
    "audio_index_suggestion": 5314
@@ -877,7 +877,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è sempre vietata in seconda fila",
-   "ar_explanation": "حظر الصف الثاني يخص الركن، وليس كل وقفة وجيزة إذا لم تعرقل المرور.",
+   "ar_explanation": "الحظر في الصف الثاني يخص الركن، وليس كل توقف لحظي لا يعرقل المرور.",
    "clip_it": "audio/it-23696.mp3",
    "clip_ar": "audio/ar-23696.mp3",
    "audio_index_suggestion": 5315
@@ -888,7 +888,7 @@
    "topic": "sosta",
    "answer": "F",
    "it_read_text": "La fermata è vietata in ogni caso nelle ore notturne",
-   "ar_explanation": "لا يوجد حظر عام على التوقف ليلاً؛ اتبع الإشارات وقواعد الطريق.",
+   "ar_explanation": "الليل وحده لا يجعل fermata ممنوعة؛ اتبع العلامات وقواعد المرور.",
    "clip_it": "audio/it-23697.mp3",
    "clip_ar": "audio/ar-23697.mp3",
    "audio_index_suggestion": 5316
@@ -1031,7 +1031,7 @@
    "topic": "sosta",
    "answer": "V",
    "it_read_text": "Salvo diversa segnalazione il conducente, in caso di sosta nei centri abitati, deve collocare il veicolo il più vicino possibile al margine destro della carreggiata, parallelamente ad esso e secondo il senso di marcia, purché esista il marciapiede rialzato",
-   "ar_explanation": "داخل المناطق السكنية، اركن قرب الحافة اليمنى وبموازاتها وفي اتجاه السير إذا وجد رصيف مرتفع، ما لم توجد إشارة مخالفة.",
+   "ar_explanation": "داخل المناطق السكنية، اركن بمحاذاة الحافة اليمنى وفي اتجاه السير إذا وجد رصيف مرتفع، ما لم تدل علامة على خلاف ذلك.",
    "clip_it": "audio/it-23710.mp3",
    "clip_ar": "audio/ar-23710.mp3",
    "audio_index_suggestion": 5329
@@ -1075,7 +1075,7 @@
    "topic": "sosta",
    "answer": "V",
    "it_read_text": "Fuori dei centri abitati il conducente deve collocare il veicolo in sosta fuori della carreggiata, ma non sulle banchine, salvo diversa segnalazione",
-   "ar_explanation": "خارج المناطق السكنية، يحظر الركن على الأكتاف إلا إذا سمحت الإشارة.",
+   "ar_explanation": "خارج المناطق السكنية، لا تركن على الكتف؛ يُستثنى ما تسمح به إشارة.",
    "clip_it": "audio/it-23714.mp3",
    "clip_ar": "audio/ar-23714.mp3",
    "audio_index_suggestion": 5333

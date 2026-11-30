@@ -157,7 +157,7 @@ clips: audio/it-23647.mp3 / audio/ar-23647.mp3 (audio_index 5267)
 
 ## 32. id 23648 [F]
 IT: La fermata per esigenze del conducente può avere la durata massima di dieci minuti
-AR: لا يحدد القانون عشر دقائق كحد أقصى عام لـ fermata؛ الشرط ألا تعرقل المرور.
+AR: لا يوجد حد عام مدته عشر دقائق لـ fermata لحاجة السائق؛ المهم ألا تعرقل حركة المرور.
 clips: audio/it-23648.mp3 / audio/ar-23648.mp3 (audio_index 5268)
 
 ## 33. id 23649 [F]
@@ -217,7 +217,7 @@ clips: audio/it-23659.mp3 / audio/ar-23659.mp3 (audio_index 5279)
 
 ## 44. id 23660 [V]
 IT: Fuori dei centri abitati, il conducente, in caso di fermata, deve collocare, se possibile, il veicolo fuori della carreggiata
-AR: خارج المناطق السكنية، ضع المركبة خارج الطريق عند fermata إن أمكن.
+AR: خارج المناطق السكنية، ضع المركبة خارج مسار المركبات عند fermata إذا أمكن.
 clips: audio/it-23660.mp3 / audio/ar-23660.mp3 (audio_index 5280)
 
 ## 45. id 23661 [V]
@@ -232,7 +232,7 @@ clips: audio/it-23662.mp3 / audio/ar-23662.mp3 (audio_index 5282)
 
 ## 47. id 23664 [F]
 IT: Fuori dei centri abitati, il conducente, in caso di fermata ha l'obbligo di collocare il veicolo fuori della carreggiata, eventualmente su una pista ciclabile
-AR: لا يجوز وضع المركبة على مسار الدراجات عند التوقف خارج المناطق السكنية.
+AR: خارج المناطق السكنية، لا تستخدم مسار الدراجات مكاناً للتوقف.
 clips: audio/it-23664.mp3 / audio/ar-23664.mp3 (audio_index 5283)
 
 ## 48. id 23665 [V]
@@ -262,22 +262,22 @@ clips: audio/it-23669.mp3 / audio/ar-23669.mp3 (audio_index 5288)
 
 ## 53. id 23670 [V]
 IT: Fuori dai centri abitati e sulle strade urbane di scorrimento la fermata è vietata in prossimità dei dossi.
-AR: خارج المناطق السكنية وعلى الطرق الحضرية الرئيسية، يحظر التوقف قرب قمم المرتفعات.
+AR: خارج المناطق السكنية وعلى الطرق الحضرية ذات التدفق المروري السريع، يمنع التوقف قرب قمة المرتفع.
 clips: audio/it-23670.mp3 / audio/ar-23670.mp3 (audio_index 5289)
 
 ## 54. id 23671 [V]
 IT: La fermata è vietata nelle curve e, fuori dei centri abitati e sulle strade urbane di scorrimento, anche in loro prossimità
-AR: يحظر التوقف في المنحنيات، وكذلك بالقرب منها خارج المناطق السكنية وعلى الطرق الحضرية الرئيسية.
+AR: التوقف ممنوع في المنحنيات، وقربها خارج المناطق السكنية وعلى الطرق الحضرية ذات التدفق السريع.
 clips: audio/it-23671.mp3 / audio/ar-23671.mp3 (audio_index 5290)
 
 ## 55. id 23672 [F]
 IT: La fermata è vietata sul margine destro della carreggiata
-AR: ليس التوقف عند الحافة اليمنى ممنوعاً بحد ذاته؛ نفّذه بأمان ومن دون إعاقة السير.
+AR: يجوز التوقف بمحاذاة الحافة اليمنى إذا كان آمناً ولا يعرقل السير.
 clips: audio/it-23672.mp3 / audio/ar-23672.mp3 (audio_index 5291)
 
 ## 56. id 23673 [F]
 IT: La fermata è vietata lungo il margine sinistro di una carreggiata a senso unico di circolazione
-AR: في طريق حضري باتجاه واحد، ليس التوقف عند الحافة اليسرى ممنوعاً بحد ذاته.
+AR: يجوز التوقف بمحاذاة الحافة اليسرى في طريق باتجاه واحد؛ ليس ممنوعاً دائماً.
 clips: audio/it-23673.mp3 / audio/ar-23673.mp3 (audio_index 5292)
 
 ## 57. id 23674 [F]
@@ -287,7 +287,7 @@ clips: audio/it-23674.mp3 / audio/ar-23674.mp3 (audio_index 5293)
 
 ## 58. id 23675 [F]
 IT: La fermata è vietata allo sbocco dei passi carrabili
-AR: الوقفة القصيرة عند مدخل السيارات ليست محظورة، لكن الركن هناك ممنوع.
+AR: الوقفة عند مخرج مدخل السيارات مسموحة؛ الحظر هناك يخص الركن.
 clips: audio/it-23675.mp3 / audio/ar-23675.mp3 (audio_index 5294)
 
 ## 59. id 23676 [F]
@@ -322,12 +322,12 @@ clips: audio/it-23681.mp3 / audio/ar-23681.mp3 (audio_index 5300)
 
 ## 65. id 23682 [F]
 IT: La fermata è vietata limitatamente alle ore di esercizio, in corrispondenza dei distributori di carburante
-AR: في ساعات العمل، المنع قرب مضخات الوقود يتعلق بالركن لا بالوقفة القصيرة.
+AR: في ساعات تشغيل مضخات الوقود، المنع قربها يخص الركن لا الوقفة المؤقتة.
 clips: audio/it-23682.mp3 / audio/ar-23682.mp3 (audio_index 5301)
 
 ## 66. id 23683 [F]
 IT: La fermata è vietata dopo il segnale DIVIETO DI SOSTA
-AR: إشارة منع الركن تحظر ترك المركبة، لكنها لا تمنع الوقفة القصيرة وحدها.
+AR: علامة DIVIETO DI SOSTA تمنع الركن، لا fermata القصيرة.
 clips: audio/it-23683.mp3 / audio/ar-23683.mp3 (audio_index 5302)
 
 ## 67. id 23684 [F]
@@ -337,17 +337,17 @@ clips: audio/it-23684.mp3 / audio/ar-23684.mp3 (audio_index 5303)
 
 ## 68. id 23685 [F]
 IT: La fermata è vietata lungo le autostrade, anche in caso di emergenza
-AR: يحظر التوقف على الطرق السريعة، لكن يستثنى التوقف الاضطراري في المكان المخصص.
+AR: التوقف على الطريق السريع ليس محظوراً في الطوارئ داخل المكان المخصص.
 clips: audio/it-23685.mp3 / audio/ar-23685.mp3 (audio_index 5304)
 
 ## 69. id 23686 [F]
 IT: Nei centri abitati la fermata è vietata in prossimità delle aree di intersezione, a più di 5 metri
-AR: في المدن، حظر التوقف قرب التقاطع يشمل أقل من خمسة أمتار، لا ما يتجاوزها.
+AR: داخل المناطق السكنية، الحظر قرب التقاطع لا يمتد لما بعد خمسة أمتار.
 clips: audio/it-23686.mp3 / audio/ar-23686.mp3 (audio_index 5305)
 
 ## 70. id 23687 [F]
 IT: La fermata è consentita sulle corsie di accelerazione, purché brevissima
-AR: حارة التسارع مخصصة للاندماج؛ لا يجوز التوقف فيها ولو لبرهة.
+AR: حارة التسارع للاندماج في الطريق، فلا تتوقف فيها ولو لبرهة.
 clips: audio/it-23687.mp3 / audio/ar-23687.mp3 (audio_index 5306)
 
 ## 71. id 23688 [V]
@@ -367,12 +367,12 @@ clips: audio/it-23690.mp3 / audio/ar-23690.mp3 (audio_index 5309)
 
 ## 74. id 23691 [V]
 IT: La fermata è consentita allo sbocco dei passi carrabili
-AR: الوقفة القصيرة عند مدخل السيارات جائزة، بينما الركن هناك ممنوع.
+AR: يجوز التوقف القصير عند مخرج مدخل السيارات؛ لا تترك المركبة مركونة هناك.
 clips: audio/it-23691.mp3 / audio/ar-23691.mp3 (audio_index 5310)
 
 ## 75. id 23692 [V]
 IT: La fermata è consentita davanti ai cassonetti dei rifiuti urbani
-AR: يجوز التوقف لفترة قصيرة أمام حاوية النفايات؛ الركن هو الممنوع.
+AR: يجوز التوقف أمام حاوية النفايات؛ أما الركن فيمنع تفريغها.
 clips: audio/it-23692.mp3 / audio/ar-23692.mp3 (audio_index 5311)
 
 ## 76. id 23693 [F]
@@ -382,22 +382,22 @@ clips: audio/it-23693.mp3 / audio/ar-23693.mp3 (audio_index 5312)
 
 ## 77. id 23694 [F]
 IT: La fermata per esigenze di brevissima durata è vietata sulle piste ciclabili ma non agli sbocchi di esse
-AR: التوقف القصير ممنوع على مسار الدراجات وعند مداخله، وكلا الموضعين محظور.
+AR: يحظر التوقف على مسار الدراجات وعند مخارجه حتى لو كانت المدة قصيرة.
 clips: audio/it-23694.mp3 / audio/ar-23694.mp3 (audio_index 5313)
 
 ## 78. id 23695 [F]
 IT: La fermata è vietata allo sbocco dei passi carrabili
-AR: مدخل السيارات ليس موضعاً يحظر فيه التوقف القصير؛ الحظر يخص الركن.
+AR: يجوز التوقف لحظياً عند مخرج مدخل السيارات؛ الممنوع هو الركن.
 clips: audio/it-23695.mp3 / audio/ar-23695.mp3 (audio_index 5314)
 
 ## 79. id 23696 [F]
 IT: La fermata è sempre vietata in seconda fila
-AR: حظر الصف الثاني يخص الركن، وليس كل وقفة وجيزة إذا لم تعرقل المرور.
+AR: الحظر في الصف الثاني يخص الركن، وليس كل توقف لحظي لا يعرقل المرور.
 clips: audio/it-23696.mp3 / audio/ar-23696.mp3 (audio_index 5315)
 
 ## 80. id 23697 [F]
 IT: La fermata è vietata in ogni caso nelle ore notturne
-AR: لا يوجد حظر عام على التوقف ليلاً؛ اتبع الإشارات وقواعد الطريق.
+AR: الليل وحده لا يجعل fermata ممنوعة؛ اتبع العلامات وقواعد المرور.
 clips: audio/it-23697.mp3 / audio/ar-23697.mp3 (audio_index 5316)
 
 ## 81. id 23698 [V]
@@ -462,7 +462,7 @@ clips: audio/it-23709.mp3 / audio/ar-23709.mp3 (audio_index 5328)
 
 ## 93. id 23710 [V]
 IT: Salvo diversa segnalazione il conducente, in caso di sosta nei centri abitati, deve collocare il veicolo il più vicino possibile al margine destro della carreggiata, parallelamente ad esso e secondo il senso di marcia, purché esista il marciapiede rialzato
-AR: داخل المناطق السكنية، اركن قرب الحافة اليمنى وبموازاتها وفي اتجاه السير إذا وجد رصيف مرتفع، ما لم توجد إشارة مخالفة.
+AR: داخل المناطق السكنية، اركن بمحاذاة الحافة اليمنى وفي اتجاه السير إذا وجد رصيف مرتفع، ما لم تدل علامة على خلاف ذلك.
 clips: audio/it-23710.mp3 / audio/ar-23710.mp3 (audio_index 5329)
 
 ## 94. id 23711 [V]
@@ -482,7 +482,7 @@ clips: audio/it-23713.mp3 / audio/ar-23713.mp3 (audio_index 5332)
 
 ## 97. id 23714 [V]
 IT: Fuori dei centri abitati il conducente deve collocare il veicolo in sosta fuori della carreggiata, ma non sulle banchine, salvo diversa segnalazione
-AR: خارج المناطق السكنية، يحظر الركن على الأكتاف إلا إذا سمحت الإشارة.
+AR: خارج المناطق السكنية، لا تركن على الكتف؛ يُستثنى ما تسمح به إشارة.
 clips: audio/it-23714.mp3 / audio/ar-23714.mp3 (audio_index 5333)
 
 ## 98. id 23715 [V]
