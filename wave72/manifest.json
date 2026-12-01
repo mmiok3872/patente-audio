@@ -1,0 +1,127 @@
+{
+  "wave": 72,
+  "app_order_after_id": 31054,
+  "question_count": 10,
+  "topic": "responsabilita",
+  "voices": {
+    "it": "Erinome",
+    "ar": "Leda"
+  },
+  "rules": {
+    "it_read": "Read it_read_text verbatim, question only, never reveal the answer.",
+    "ar_explanation": "Explanation of why the official answer is right; never contains the words صح or غلط; Egyptian Arabic, Leda voice.",
+    "format": "MP3 mono 24 kHz, 32 kbps CBR target (~4 KB/s). Filenames as clip_it/clip_ar."
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": 31055,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "L’attenzione alla guida è importante solo quando si compiono manovre pericolose quali, ad esempio, un sorpasso",
+      "ar_explanation": "الانتباه مهم في السواقة طول الوقت، مش بس في المناورات الخطرة زي التخطي.",
+      "clip_it": "audio/it-31055.mp3",
+      "clip_ar": "audio/ar-31055.mp3",
+      "audio_index_suggestion": 7037
+    },
+    {
+      "order": 2,
+      "id": 31056,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "Bere un liquore ad alta gradazione alcolica permette di migliorare l’attenzione dopo circa 10 minuti dall’ingestione",
+      "ar_explanation": "الكحول بتقلل الانتباه ورد الفعل، مش بتحسنهم، حتى بعد 10 دقايق.",
+      "clip_it": "audio/it-31056.mp3",
+      "clip_ar": "audio/ar-31056.mp3",
+      "audio_index_suggestion": 7038
+    },
+    {
+      "order": 3,
+      "id": 31057,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "Sintonizzare manualmente l’autoradio non comporta perdita di attenzione alla strada, perché è un compito che si è abituati a svolgere",
+      "ar_explanation": "ضبط الراديو بإيدك بيشتت انتباهك عن الطريق حتى لو متعود عليه.",
+      "clip_it": "audio/it-31057.mp3",
+      "clip_ar": "audio/ar-31057.mp3",
+      "audio_index_suggestion": 7039
+    },
+    {
+      "order": 4,
+      "id": 31058,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "Se si è stato di ebbrezza lieve, si riesce a guidare comunque in sicurezza",
+      "ar_explanation": "حتى السُكر الخفيف بيقلل القدرة على السواقة الآمنة.",
+      "clip_it": "audio/it-31058.mp3",
+      "clip_ar": "audio/ar-31058.mp3",
+      "audio_index_suggestion": 7040
+    },
+    {
+      "order": 5,
+      "id": 31059,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "La quantità di attenzione che si può prestare alla strada mentre si guida è illimitata",
+      "ar_explanation": "قدرة الانتباه محدودة، مش بلا حدود.",
+      "clip_it": "audio/it-31059.mp3",
+      "clip_ar": "audio/ar-31059.mp3",
+      "audio_index_suggestion": 7041
+    },
+    {
+      "order": 6,
+      "id": 31060,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "Con 0,5 grammi per litro di alcool nel sangue si riesce a concentrarsi meglio",
+      "ar_explanation": "حتى 0.5 جرام كحول في اللتر بتقلل التركيز، مش بتحسنه.",
+      "clip_it": "audio/it-31060.mp3",
+      "clip_ar": "audio/ar-31060.mp3",
+      "audio_index_suggestion": 7042
+    },
+    {
+      "order": 7,
+      "id": 31061,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "I nostri sensi riescono a cogliere tutti gli stimoli presenti nell’ambiente",
+      "ar_explanation": "حواسنا مش بتلتقط كل المؤثرات اللي حوالينا.",
+      "clip_it": "audio/it-31061.mp3",
+      "clip_ar": "audio/ar-31061.mp3",
+      "audio_index_suggestion": 7043
+    },
+    {
+      "order": 8,
+      "id": 31062,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "I nostri sensi sono in grado di percepire stimoli di qualunque intensità",
+      "ar_explanation": "حواسنا مش بتحس بأي مؤثر مهما كانت شدته، فيه حد أدنى للإدراك.",
+      "clip_it": "audio/it-31062.mp3",
+      "clip_ar": "audio/ar-31062.mp3",
+      "audio_index_suggestion": 7044
+    },
+    {
+      "order": 9,
+      "id": 31063,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "In condizioni di traffico intenso lo stress può aiutare il conducente a mantenersi vigile",
+      "ar_explanation": "الضغط العصبي في الزحمة بيقلل التركيز، مش بيساعد السواق يفضل متيقظ.",
+      "clip_it": "audio/it-31063.mp3",
+      "clip_ar": "audio/ar-31063.mp3",
+      "audio_index_suggestion": 7045
+    },
+    {
+      "order": 10,
+      "id": 31064,
+      "topic": "responsabilita",
+      "answer": "F",
+      "it_read_text": "L’udito non è un senso importante quando si guida",
+      "ar_explanation": "السمع مهم جداً في السواقة، بيحذرك من أخطار ممكن ماتشوفهاش.",
+      "clip_it": "audio/it-31064.mp3",
+      "clip_ar": "audio/ar-31064.mp3",
+      "audio_index_suggestion": 7046
+    }
+  ]
+}
