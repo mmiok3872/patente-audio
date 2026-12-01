@@ -1,0 +1,28 @@
+{
+  "wave": 73,
+  "app_order_after_id": 31064,
+  "question_count": 1,
+  "topic": "distanza",
+  "voices": {
+    "it": "Erinome",
+    "ar": "Leda"
+  },
+  "rules": {
+    "it_read": "Read it_read_text verbatim, question only, never reveal the answer.",
+    "ar_explanation": "Explanation of why the official answer is right; never contains the words صح or غلط; Egyptian Arabic, Leda voice.",
+    "format": "MP3 mono 24 kHz, 32 kbps CBR target (~4 KB/s). Filenames as clip_it/clip_ar."
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": 22592,
+      "topic": "distanza",
+      "answer": "F",
+      "it_read_text": "La distrazione del conducente non è determinata dall'uso del \"cellulare\"",
+      "ar_explanation": "استخدام الموبايل بيشتت السواق، لأنه بيشيل انتباهه من على الطريق.",
+      "clip_it": "audio/it-22592.mp3",
+      "clip_ar": "audio/ar-22592.mp3",
+      "audio_index_suggestion": 7047
+    }
+  ]
+}
