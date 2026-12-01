@@ -1,0 +1,44 @@
+{
+  "wave": 74,
+  "question_count": 3,
+  "topic": "distanza",
+  "voices": {
+    "it": "Erinome",
+    "ar": "Leda"
+  },
+  "note": "AR-only wave: Italian clips for these ids are already embedded in the app; only ar clips needed.",
+  "rules": {
+    "it_read": "Read it_read_text verbatim, question only, never reveal the answer.",
+    "ar_explanation": "Explanation of why the official answer is right; never contains the words صح or غلط; Egyptian Arabic, Leda voice.",
+    "format": "MP3 mono 24 kHz, 32 kbps CBR target (~4 KB/s). Filenames as clip_ar."
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": 22547,
+      "topic": "distanza",
+      "answer": "F",
+      "it_read_text": "Il conducente ha l'obbligo di controllare che il veicolo che lo segue rispetti la distanza di sicurezza",
+      "ar_explanation": "السواق مسؤول عن المسافة اللي بينه وبين العربية اللي قدامه بس. العربية اللي ورا هي اللي لازم تحافظ على مسافتها، فالسواق مش ملزم يراقبها.",
+      "clip_ar": "audio/ar-22547.mp3"
+    },
+    {
+      "order": 2,
+      "id": 22601,
+      "topic": "distanza",
+      "answer": "F",
+      "it_read_text": "In un secondo, si percorrono circa m 15 se si viaggia a 130 km/h",
+      "ar_explanation": "لما تمشي بسرعة 130 كم في الساعة، بتقطع حوالي 36 متر في الثانية الواحدة، مش 15 متر. يعني المسافة أكبر بكتير من الرقم ده.",
+      "clip_ar": "audio/ar-22601.mp3"
+    },
+    {
+      "order": 3,
+      "id": 22625,
+      "topic": "distanza",
+      "answer": "F",
+      "it_read_text": "Lo spazio totale di arresto è pari allo spazio percorso durante la frenata",
+      "ar_explanation": "مسافة الوقوف الكاملة هي مسافة رد الفعل زائد مسافة الفرملة. يعني أكبر من مسافة الفرملة لوحدها.",
+      "clip_ar": "audio/ar-22625.mp3"
+    }
+  ]
+}
