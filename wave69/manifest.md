@@ -267,7 +267,7 @@ clips: audio/it-25246.mp3 / audio/ar-25246.mp3 (audio_index 6789)
 
 ## 54. id 25247 [F] (veicolo)
 IT: Se in uno pneumatico del tipo "tubeless" si è conficcato un chiodo, bisogna estrarlo subito, per evitare che il pneumatico possa esplodere
-AR: ماتشيلش المسمار من إطار التيوبلس، لأنه بيسد الخرم وبيمنع الهوا من الخروج بسرعة.
+AR: ماتشيلش المسمار، لأنه بيسد الخرم، ولو اتشال الهوا هيطلع بسرعة والإطار يفضى فجأة.
 clips: audio/it-25247.mp3 / audio/ar-25247.mp3 (audio_index 6790)
 
 ## 55. id 25248 [F] (veicolo)
